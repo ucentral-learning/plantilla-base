@@ -1,0 +1,66 @@
+/* =========================================================
+   Paleta · Universidad Central
+   ---------------------------------------------------------
+   Base fija del cliente: azul marino y coral. El acento es uno de los
+   cinco de los archivos del diseñador: el azul pizarra, elegido por el
+   arquitecto en la muestra de UCEN-001 (T4, 2026-11-22).
+   Origen de cada valor y contrastes: ../INSTITUCION.md §1.1.
+
+   Este archivo se carga ANTES de core.css: los tokens que core.css
+   también define se declaran con `html:root` (especificidad
+   0,1,1 > 0,1,0) para ganarle sin tocar el motor.
+   ========================================================= */
+
+/* --- Los 3 tokens que el motor lee vía var() --- */
+:root {
+  --c-acento: #0E2267;   /* Azul marino · acción: botones, enlaces, estado activo */
+  --c-info:   #2D4BA8;   /* Azul medio del kit HTML · lo informativo (7,83:1 sobre blanco) */
+  --c-deep:   #0B1A4F;   /* Azul del menú lateral del kit HTML · menú, portada, bandas */
+}
+
+html:root {
+  /* --- Marca: azul marino y coral fijos; el acento, de la variante que elija el cliente --- */
+  --c-azul:        #0E2267;   /* kit HTML, css/modulos/00-variables.css (--navy) */
+  --c-coral:       #DB5738;   /* archivos del diseñador (sufijo N_db5738) y Portada de inicio.svg · solo gráfico sobre claro: 3,87:1 */
+  --c-coral-hondo: #B23D1C;   /* kit HTML (--orange-deep) · el coral cuando es texto sobre claro: 5,87:1 */
+  --c-coral-suave: #F08A6A;   /* kit HTML (--orange-soft) · el coral sobre el menú azul: 6,71:1 */
+  --c-variante:    #57688E;   /* azul pizarra, sufijo 57688e de los archivos del diseñador (UCEN-001 T4) · solo gráfico: 5,56:1 sobre blanco, 2,62:1 sobre el azul marino */
+
+  /* --- Estados (acierto, alerta, error): los del motor son claros para texto sobre superficie clara
+     (Relacionar comprobado: «✓ Correcta» 1,82:1, «✗ Revisar» 3,52:1; UCEN-001 T3). Se oscurecen lo
+     justo para 4,5:1, como en otra institución de la RED; el error es el coral hondo del kit HTML (--bad). --- */
+  --success: #19703F;
+  --warning: #9A5B00;
+  --danger:  #B23D1C;
+
+  /* --- Tratamiento plano, como el kit HTML del cliente: botones lisos, sin halo --- */
+  --grad-brand: linear-gradient(var(--c-acento), var(--c-acento));
+  --glow-brand: 0 0 0 0 transparent;
+
+  /* --- Tipografía: Poppins en títulos y texto, servida desde assets/fonts/ (D16) --- */
+  --font-display: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif:   var(--font-display);
+  --font-body:    'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    var(--font-body);
+}
+
+/* --- Superficies y texto: los del kit HTML, iguales en las dos versiones del motor, «Oscura»
+   (hibrida: menú azul, contenido claro) y «Clara» (menú blanco). `html:root` (0,1,1) gana a
+   `:root, [data-version="hibrida"]` y a `[data-version="clara"]` de core.css (0,1,0). --- */
+html:root {
+  --bg-app:     #F3F5F9;   /* kit --bg */
+  --bg-surface: #FFFFFF;
+  --bg-card:    #FFFFFF;
+  --bg-muted:   #F2F5FC;   /* kit --blue-soft */
+  --border-c:   #D7DCE5;   /* kit --line */
+  --text-head:  #0E2267;   /* 13,33:1 sobre el fondo */
+  --text-pri:   #1E2126;   /* kit --ink · 14,79:1 */
+  --text-mut:   #4B5059;   /* kit --muted · 7,43:1 */
+}
+
+/* --- Versión «Clara» (menú blanco): el texto y el filete del menú, en la gama del cliente. --- */
+html:root[data-version="clara"] {
+  --sb-text:     #0E2267;
+  --sb-text-mut: #4B5059;
+  --border-sb:   #D7DCE5;
+}

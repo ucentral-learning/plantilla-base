@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" aria-hidden="true">
+  <!-- Universidad Central (UCEN-001 T3) · familia gráfica de Universidad Central (D15): bloque de esquinas opuestas,
+       hoja con las respuestas, estrella de cuatro puntas coral, cuña y puntos. -->
+  <path d="M40 30 H236 a36 36 0 0 1 36 36 V210 H76 a36 36 0 0 1 -36 -36 Z" fill="#0E2267"/>
+  <rect x="96" y="52" width="140" height="168" rx="12" fill="#fff" transform="rotate(-5 166 136)"/>
+  <g transform="rotate(-5 166 136)">
+    <circle cx="124" cy="92" r="9" fill="none" stroke="#0E2267" stroke-width="3"/>
+    <path d="M119 92 l4 4 l7 -8" fill="none" stroke="#DB5738" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="142" y="86" width="72" height="8" rx="4" fill="#C9D4EE"/>
+    <circle cx="124" cy="130" r="9" fill="none" stroke="#0E2267" stroke-width="3"/>
+    <rect x="142" y="124" width="58" height="8" rx="4" fill="#C9D4EE"/>
+    <circle cx="124" cy="168" r="9" fill="#0E2267"/>
+    <rect x="142" y="162" width="66" height="8" rx="4" fill="#C9D4EE"/>
+  </g>
+  <path d="M266 12 C270 34 276 40 298 44 C276 48 270 54 266 76 C262 54 256 48 234 44 C256 40 262 34 266 12 Z" fill="#DB5738"/>
+  <path d="M8 168 a40 40 0 0 1 40 -40 V168 Z" fill="#F08A6A"/>
+  <circle cx="300" cy="196" r="8" fill="#F5C9BA"/>
+  <circle cx="22" cy="214" r="6" fill="#0E2267"/>
+</svg>

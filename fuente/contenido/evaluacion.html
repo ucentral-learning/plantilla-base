@@ -1,0 +1,102 @@
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Unidad 1</div>
+        <h1 class="ova-screen__title">Evaluación</h1>
+      </header>
+
+      <!-- Plantilla: la evaluación del catálogo (presentación, dos preguntas, Relacionar y cierre), la de la
+           muestra aprobada en UCEN-001 T3. Preguntas, opciones y retroalimentación son literales del banco
+           de preguntas del Word; la letra de cada opción la pone el componente. -->
+      <div class="ova-evalquiz" data-ova-evalquiz data-label-item="Pregunta" data-label-items="preguntas" data-reveal>
+        <div class="ova-evalquiz__slide is-active" data-slide="intro">
+          <div class="ova-eval-intro">
+            <div class="ova-eval-intro__tarjeta">
+              <img class="ova-eval-intro__img" src="assets/img/curso/presentacion-evaluacion.svg" alt="" />
+              <div class="ova-eval-intro__cuerpo">
+                <p class="ova-eval-intro__texto">Dos preguntas de selección y un apareamiento sobre cómo un <strong>dato</strong> se convierte en una <strong>decisión</strong>.</p>
+                <button class="ova-evalquiz__btn ova-evalquiz__btn--primary" data-evalquiz-go="1">Comenzar <iconify-icon icon="mdi:arrow-right"></iconify-icon></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ova-evalquiz__slide" data-slide="r1" data-section="El ciclo de una decisión" data-section-color="acento">
+          <div>
+            <h3 class="ova-rotulo"><strong>El ciclo de una decisión</strong></h3>
+            <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione la opción correcta.</p>
+            <div class="ova-quiz">
+              <p class="ova-quiz__contexto">Un gerente pide «todos los datos de ventas» para decidir si abre una nueva sede. Recibe un archivo con dos millones de filas y no sabe por dónde empezar.</p>
+              <h3 class="ova-quiz__question">¿Qué paso del ciclo se saltó?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Formular la pregunta</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Analizar</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Decidir y revisar</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Ninguno: tener todos los datos es el primer paso</button>
+              </div>
+              <div class="ova-quiz__feedback"
+                   data-correct="Sin una pregunta clara no se sabe qué datos reunir ni cómo mirarlos. «¿La nueva sede vendería al menos lo que vende la sede más pequeña?» ya le dice qué columnas necesita."
+                   data-wrong="Sin una pregunta clara no se sabe qué datos reunir ni cómo mirarlos. «¿La nueva sede vendería al menos lo que vende la sede más pequeña?» ya le dice qué columnas necesita."></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ova-evalquiz__slide" data-slide="r2" data-section="Maneras de mirar" data-section-color="info">
+          <div>
+            <h3 class="ova-rotulo"><strong>Maneras de mirar los datos</strong></h3>
+            <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione la opción correcta.</p>
+            <div class="ova-quiz">
+              <h3 class="ova-quiz__question">Una analista pasa de las ventas del año a las ventas de cada mes. ¿Qué operación hizo?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Rotar</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Cortar y filtrar</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Profundizar</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Ninguna de las anteriores</button>
+              </div>
+              <div class="ova-quiz__feedback"
+                   data-correct="Profundizar es bajar del total al detalle. Rotar cambia filas por columnas, y cortar deja a la vista solo una parte de los datos."
+                   data-wrong="Profundizar es bajar del total al detalle. Rotar cambia filas por columnas, y cortar deja a la vista solo una parte de los datos."></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ova-evalquiz__slide" data-slide="apareamiento" data-section="Conceptos del tema" data-section-color="acento">
+          <div>
+            <h3 class="ova-rotulo"><strong>Conceptos del tema</strong></h3>
+            <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en un elemento y después en el que le corresponde. La letra de la izquierda aparecerá en la tarjeta que usted una. Para cambiar una unión, vuelva a hacer clic en uno de los dos elementos.</p>
+            <h3 class="ova-quiz__question">Relacione cada paso con lo que se hace en él.</h3>
+            <div class="ova-empar">
+              <div class="ova-empar__col">
+                <button class="ova-empar__item" data-ova-match="B">Formular la pregunta</button>
+                <button class="ova-empar__item" data-ova-match="D">Reunir los datos</button>
+                <button class="ova-empar__item" data-ova-match="A">Analizar</button>
+                <button class="ova-empar__item" data-ova-match="C">Decidir y revisar</button>
+              </div>
+              <div class="ova-empar__col">
+                <button class="ova-empar__item" data-ova-match="A">Comparar, ordenar y cruzar</button>
+                <button class="ova-empar__item" data-ova-match="B">Escribir qué se necesita decidir</button>
+                <button class="ova-empar__item" data-ova-match="C">Volver a los datos con los resultados</button>
+                <button class="ova-empar__item" data-ova-match="D">Comprobar que las fuentes estén completas</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ova-evalquiz__slide" data-slide="cierre">
+          <div class="ova-evalquiz__section" style="text-align:left;">
+            <h2>Evaluación completada</h2>
+            <p style="max-width:60ch;">Repasar las retroalimentaciones vale tanto como acertar: cada una explica
+              por qué una opción es la adecuada y las otras no.</p>
+            <button class="ova-evalquiz__btn" data-evalquiz-restart>
+              <iconify-icon icon="mdi:refresh"></iconify-icon> Volver a intentarlo
+            </button>
+          </div>
+        </div>
+
+        <div class="ova-evalquiz__nav" data-evalquiz-nav>
+          <button class="ova-evalquiz__btn ova-evalquiz__btn--prev" data-evalquiz-prev aria-label="Pregunta anterior" title="Anterior"><iconify-icon icon="mdi:arrow-left"></iconify-icon></button>
+          <div class="ova-evalquiz__progress-bar">
+            <div class="ova-evalquiz__progress-fill" data-evalquiz-progress></div>
+          </div>
+          <span class="ova-evalquiz__counter" data-evalquiz-counter></span>
+          <button class="ova-evalquiz__btn ova-evalquiz__btn--primary" data-evalquiz-next>Siguiente <iconify-icon icon="mdi:arrow-right"></iconify-icon></button>
+        </div>
+      </div>
