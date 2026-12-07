@@ -162,9 +162,11 @@ function generarTemario(menu) {
       const nota = m.nota ? ` <em>· ${m.nota}</em>` : '';
       return `            <li${sub}><a class="ova-fila" href="${m.file}">${marca}<span class="t">${m.titulo}${nota}</span><span class="ova-fila__ir" aria-hidden="true">→</span></a></li>`;
     }).join('\n');
+    /* El título va en su propio <span>: la etiqueta es flex en varias pieles y, suelto, un título con
+       cursiva (<i>…</i>) se partía en varios ítems y cambiaba de orden al envolver. */
     const tag = b.icon
-      ? `<iconify-icon icon="${b.icon}"></iconify-icon> ${b.titulo}`
-      : b.titulo;
+      ? `<iconify-icon icon="${b.icon}"></iconify-icon> <span>${b.titulo}</span>`
+      : `<span>${b.titulo}</span>`;
     // El título del bloque de un tema lleva a la pantalla del tema:
     // sin esto, esa pantalla no sería alcanzable desde el índice.
     const cab = b.href
@@ -283,7 +285,8 @@ for (const m of menu) {
   let html = molde
     .replaceAll('{{ID}}',           m.id)
     .replaceAll('{{NUM}}',          m.num)
-    .replaceAll('{{TITULO}}',       m.titulo)
+    /* {{TITULO}} solo va al <title>: sin las etiquetas que el título del menú pueda traer (<i>…</i>) */
+    .replaceAll('{{TITULO}}',       String(m.titulo).replace(/<[^>]+>/g, ''))
     .replaceAll('{{CURSO_NOMBRE}}', cfg.course.name)
     .replaceAll('{{PRESET}}',       cfg.course.preset)
     .replaceAll('{{CONTENIDO}}',    contenido.replaceAll('{{NUM}}', m.num))

@@ -3,78 +3,130 @@
         <h1 class="ova-screen__title">Evaluación</h1>
       </header>
 
-      <!-- Plantilla: la evaluación del catálogo (presentación, dos preguntas, Relacionar y cierre), la de la
-           muestra aprobada en UCEN-001 T3. Preguntas, opciones y retroalimentación son literales del banco
-           de preguntas del Word; la letra de cada opción la pone el componente. -->
+      <!-- Plantilla: preguntas, opciones y retroalimentación son literales del banco de preguntas del
+           Word. La letra de cada opción la pone el componente; la posición de la correcta varía. La
+           columna «Respuesta» del apareamiento es clave del docente y no se muestra. -->
       <div class="ova-evalquiz" data-ova-evalquiz data-label-item="Pregunta" data-label-items="preguntas" data-reveal>
         <div class="ova-evalquiz__slide is-active" data-slide="intro">
+          <!-- Presentación de la evaluación (catálogo): el texto de «Presentación:» del banco. Sin «Vincular
+               Imagen-N», la ilustración por defecto de Universidad Central (dibujada en su familia
+               gráfica, INSTITUCION §1.4); con ella, esa imagen. -->
           <div class="ova-eval-intro">
             <div class="ova-eval-intro__tarjeta">
               <img class="ova-eval-intro__img" src="assets/img/curso/presentacion-evaluacion.svg" alt="" />
               <div class="ova-eval-intro__cuerpo">
-                <p class="ova-eval-intro__texto">Dos preguntas de selección y un apareamiento sobre cómo un <strong>dato</strong> se convierte en una <strong>decisión</strong>.</p>
+                <p class="ova-eval-intro__texto">Tres preguntas de selección y un apareamiento sobre la estructura, las citas
+                  y la redacción de un <strong>artículo académico</strong>.</p>
                 <button class="ova-evalquiz__btn ova-evalquiz__btn--primary" data-evalquiz-go="1">Comenzar <iconify-icon icon="mdi:arrow-right"></iconify-icon></button>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="ova-evalquiz__slide" data-slide="r1" data-section="El ciclo de una decisión" data-section-color="acento">
+        <!-- Pregunta (catálogo) -->
+        <div class="ova-evalquiz__slide" data-slide="r1" data-section="Estructura del artículo" data-section-color="acento">
           <div>
-            <h3 class="ova-rotulo"><strong>El ciclo de una decisión</strong></h3>
+            <h3 class="ova-rotulo"><strong>Estructura del artículo</strong></h3>
             <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione la opción correcta.</p>
             <div class="ova-quiz">
-              <p class="ova-quiz__contexto">Un gerente pide «todos los datos de ventas» para decidir si abre una nueva sede. Recibe un archivo con dos millones de filas y no sabe por dónde empezar.</p>
-              <h3 class="ova-quiz__question">¿Qué paso del ciclo se saltó?</h3>
+              <p class="ova-quiz__contexto">Una estudiante de maestría entrega el borrador de su artículo. En la sección de resultados presenta las tablas y, debajo de cada una, explica por qué los datos confirman su hipótesis y qué implican para la práctica profesional.</p>
+              <h3 class="ova-quiz__question">¿Qué problema de estructura tiene el borrador?</h3>
               <div class="ova-quiz__opts">
-                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Formular la pregunta</button>
-                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Analizar</button>
-                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Decidir y revisar</button>
-                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Ninguno: tener todos los datos es el primer paso</button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>A.</strong> Faltan las tablas en la sección de método
+            </button>
+            <button class="ova-quiz__opt" data-correct="true">
+              <strong>B.</strong> Mezcla resultados con discusión: la interpretación va en la sección de discusión
+            </button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>C.</strong> Las tablas deberían ir en un anexo
+            </button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>D.</strong> La hipótesis no debe mencionarse después de la introducción
+            </button>
               </div>
               <div class="ova-quiz__feedback"
-                   data-correct="Sin una pregunta clara no se sabe qué datos reunir ni cómo mirarlos. «¿La nueva sede vendería al menos lo que vende la sede más pequeña?» ya le dice qué columnas necesita."
-                   data-wrong="Sin una pregunta clara no se sabe qué datos reunir ni cómo mirarlos. «¿La nueva sede vendería al menos lo que vende la sede más pequeña?» ya le dice qué columnas necesita."></div>
+                   data-correct="En la estructura IMRyD, la sección de resultados presenta lo que se encontró, sin interpretarlo; la discusión es el lugar para explicar qué significan los hallazgos, cómo se relacionan con la hipótesis y qué implican (Sollaci y Pereira, 2004). Separar las dos secciones permite que el lector juzgue los datos antes de leer la interpretación de la autora."
+                   data-wrong="En la estructura IMRyD, la sección de resultados presenta lo que se encontró, sin interpretarlo; la discusión es el lugar para explicar qué significan los hallazgos, cómo se relacionan con la hipótesis y qué implican (Sollaci y Pereira, 2004). Separar las dos secciones permite que el lector juzgue los datos antes de leer la interpretación de la autora."></div>
             </div>
           </div>
         </div>
 
-        <div class="ova-evalquiz__slide" data-slide="r2" data-section="Maneras de mirar" data-section-color="info">
+        <!-- Pregunta (catálogo) -->
+        <div class="ova-evalquiz__slide" data-slide="r2" data-section="Citas y referencias" data-section-color="info">
           <div>
-            <h3 class="ova-rotulo"><strong>Maneras de mirar los datos</strong></h3>
+            <h3 class="ova-rotulo"><strong>Citas y referencias</strong></h3>
             <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione la opción correcta.</p>
             <div class="ova-quiz">
-              <h3 class="ova-quiz__question">Una analista pasa de las ventas del año a las ventas de cada mes. ¿Qué operación hizo?</h3>
+              <p class="ova-quiz__contexto">Un autor escribe: «Como se ha demostrado ampliamente, la retroalimentación formativa mejora el aprendizaje». No agrega ninguna cita.</p>
+              <h3 class="ova-quiz__question">¿Qué debe hacer con esa afirmación?</h3>
               <div class="ova-quiz__opts">
-                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Rotar</button>
-                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Cortar y filtrar</button>
-                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Profundizar</button>
-                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Ninguna de las anteriores</button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>A.</strong> Dejarla así: es conocimiento común en el campo
+            </button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>B.</strong> Ponerla entre comillas para marcar que no es suya
+            </button>
+            <button class="ova-quiz__opt" data-correct="true">
+              <strong>C.</strong> Respaldarla con una o más fuentes citadas en formato APA
+            </button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>D.</strong> Moverla a las conclusiones, donde no se exige cita
+            </button>
               </div>
               <div class="ova-quiz__feedback"
-                   data-correct="Profundizar es bajar del total al detalle. Rotar cambia filas por columnas, y cortar deja a la vista solo una parte de los datos."
-                   data-wrong="Profundizar es bajar del total al detalle. Rotar cambia filas por columnas, y cortar deja a la vista solo una parte de los datos."></div>
+                   data-correct="Toda afirmación que se presenta como establecida («se ha demostrado ampliamente») debe poder rastrearse hasta las fuentes que la sostienen. Sin cita, el lector no puede verificarla y el texto pierde credibilidad (American Psychological Association, 2020). Las comillas no resuelven el problema: solo se usan cuando se reproducen palabras textuales de otro autor."
+                   data-wrong="Toda afirmación que se presenta como establecida («se ha demostrado ampliamente») debe poder rastrearse hasta las fuentes que la sostienen. Sin cita, el lector no puede verificarla y el texto pierde credibilidad (American Psychological Association, 2020). Las comillas no resuelven el problema: solo se usan cuando se reproducen palabras textuales de otro autor."></div>
             </div>
           </div>
         </div>
 
-        <div class="ova-evalquiz__slide" data-slide="apareamiento" data-section="Conceptos del tema" data-section-color="acento">
+        <!-- Pregunta (catálogo) -->
+        <div class="ova-evalquiz__slide" data-slide="r3" data-section="Redacción" data-section-color="acento">
           <div>
-            <h3 class="ova-rotulo"><strong>Conceptos del tema</strong></h3>
+            <h3 class="ova-rotulo"><strong>Redacción</strong></h3>
+            <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione la opción correcta.</p>
+            <div class="ova-quiz">
+              <h3 class="ova-quiz__question">¿Cuál de estas oraciones cumple mejor con la claridad que exige un texto académico?</h3>
+              <div class="ova-quiz__opts">
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>A.</strong> Se procedió a la realización de un análisis de los datos recolectados por parte del equipo investigador.
+            </button>
+            <button class="ova-quiz__opt" data-correct="true">
+              <strong>B.</strong> El equipo analizó los datos recolectados.
+            </button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>C.</strong> Los datos, que fueron recolectados, fueron objeto de análisis.
+            </button>
+            <button class="ova-quiz__opt" data-correct="false">
+              <strong>D.</strong> En lo que respecta a los datos, cabe señalar que se analizaron.
+            </button>
+              </div>
+              <div class="ova-quiz__feedback"
+                   data-correct="La oración B dice lo mismo que las otras con un sujeto claro, un verbo en voz activa y sin nominalizaciones («realización de un análisis») ni muletillas («en lo que respecta a», «cabe señalar»). La claridad académica no está reñida con la precisión: está reñida con el relleno (Cassany, 2007)."
+                   data-wrong="La oración B dice lo mismo que las otras con un sujeto claro, un verbo en voz activa y sin nominalizaciones («realización de un análisis») ni muletillas («en lo que respecta a», «cabe señalar»). La claridad académica no está reñida con la precisión: está reñida con el relleno (Cassany, 2007)."></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Relacionar (catálogo): la instrucción del banco va como llamado -->
+        <div class="ova-evalquiz__slide" data-slide="apareamiento" data-section="Conceptos de la unidad" data-section-color="acento">
+          <div>
+            <h3 class="ova-rotulo"><strong>Conceptos de la unidad</strong></h3>
             <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en un elemento y después en el que le corresponde. La letra de la izquierda aparecerá en la tarjeta que usted una. Para cambiar una unión, vuelva a hacer clic en uno de los dos elementos.</p>
-            <h3 class="ova-quiz__question">Relacione cada paso con lo que se hace en él.</h3>
+            <h3 class="ova-quiz__question">Relacione cada sección del artículo con la pregunta que responde.</h3>
             <div class="ova-empar">
               <div class="ova-empar__col">
-                <button class="ova-empar__item" data-ova-match="B">Formular la pregunta</button>
-                <button class="ova-empar__item" data-ova-match="D">Reunir los datos</button>
-                <button class="ova-empar__item" data-ova-match="A">Analizar</button>
-                <button class="ova-empar__item" data-ova-match="C">Decidir y revisar</button>
+              <button class="ova-empar__item" data-ova-match="B">Introducción</button>
+              <button class="ova-empar__item" data-ova-match="D">Método</button>
+              <button class="ova-empar__item" data-ova-match="A">Resultados</button>
+              <button class="ova-empar__item" data-ova-match="C">Discusión</button>
               </div>
               <div class="ova-empar__col">
-                <button class="ova-empar__item" data-ova-match="A">Comparar, ordenar y cruzar</button>
-                <button class="ova-empar__item" data-ova-match="B">Escribir qué se necesita decidir</button>
-                <button class="ova-empar__item" data-ova-match="C">Volver a los datos con los resultados</button>
-                <button class="ova-empar__item" data-ova-match="D">Comprobar que las fuentes estén completas</button>
+              <button class="ova-empar__item" data-ova-match="A">¿Qué se encontró?</button>
+              <button class="ova-empar__item" data-ova-match="B">¿Qué problema se estudia y por qué importa?</button>
+              <button class="ova-empar__item" data-ova-match="C">¿Qué significan los hallazgos?</button>
+              <button class="ova-empar__item" data-ova-match="D">¿Cómo se hizo el estudio?</button>
               </div>
             </div>
           </div>

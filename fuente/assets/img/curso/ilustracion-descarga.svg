@@ -1,20 +1,20 @@
-<!-- UCEN-001 T5: pieza de ejemplo del catálogo («Descarga - con imagen»), dibujada en la familia gráfica de
+<!-- UCEN-001 T5 (colores: UCEN-002 T6, paleta de la guía nueva): pieza de ejemplo del catálogo («Descarga - con imagen»), dibujada en la familia gráfica de
      Universidad Central (INSTITUCION §1.4): bloque azul de esquinas opuestas, el documento con su cabecera
-     coral, el círculo de descarga, la estrella de cuatro puntas coral, una cuña del acento y puntos.
-     Paleta de skin/paleta.css (azul marino #0E2267, coral #DB5738, coral suave #F08A6A, azul pizarra #57688E). -->
+     naranja, el círculo de descarga, la estrella de cuatro puntas naranja, una cuña lima y puntos.
+     Paleta de skin/paleta.css (azul #0D2566, naranja #DB5738, naranja claro #F2876B, lima #8BAA1F). -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" aria-hidden="true">
-  <path d="M44 34 H240 a36 36 0 0 1 36 36 V214 H80 a36 36 0 0 1 -36 -36 Z" fill="#0E2267"/>
-  <path d="M6 196 a44 44 0 0 1 44 -44 V196 Z" fill="#57688E"/>
+  <path d="M44 34 H240 a36 36 0 0 1 36 36 V214 H80 a36 36 0 0 1 -36 -36 Z" fill="#0D2566"/>
+  <path d="M6 196 a44 44 0 0 1 44 -44 V196 Z" fill="#8BAA1F"/>
   <g transform="rotate(-4 160 128)">
     <rect x="104" y="50" width="120" height="150" rx="12" fill="#fff"/>
     <path d="M104 62 a12 12 0 0 1 12 -12 H212 a12 12 0 0 1 12 12 V78 H104 Z" fill="#DB5738"/>
-    <rect x="122" y="96" width="84" height="8" rx="4" fill="#C9D4EE"/>
-    <rect x="122" y="114" width="70" height="8" rx="4" fill="#C9D4EE"/>
-    <rect x="122" y="132" width="78" height="8" rx="4" fill="#C9D4EE"/>
+    <rect x="122" y="96" width="84" height="8" rx="4" fill="#DCD8EA"/>
+    <rect x="122" y="114" width="70" height="8" rx="4" fill="#DCD8EA"/>
+    <rect x="122" y="132" width="78" height="8" rx="4" fill="#DCD8EA"/>
   </g>
-  <circle cx="214" cy="178" r="30" fill="#F08A6A"/>
-  <path d="M214 162 V188 M203 178 L214 189 L225 178" fill="none" stroke="#0E2267" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="214" cy="178" r="30" fill="#F2876B"/>
+  <path d="M214 162 V188 M203 178 L214 189 L225 178" fill="none" stroke="#0D2566" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M276 10 C280 30 285 35 304 38 C285 41 280 46 276 66 C272 46 267 41 248 38 C267 35 272 30 276 10 Z" fill="#DB5738"/>
-  <circle cx="300" cy="200" r="7" fill="#F5C9BA"/>
-  <circle cx="30" cy="226" r="5" fill="#0E2267"/>
+  <circle cx="300" cy="200" r="7" fill="#F2876B"/>
+  <circle cx="30" cy="226" r="5" fill="#0D2566"/>
 </svg>

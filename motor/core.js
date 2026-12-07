@@ -16,6 +16,10 @@
   const VERSION_LABELS = { hibrida: 'Oscura', clara: 'Clara' };
   const VERSION_ICONS  = { hibrida: 'mdi:weather-night', clara: 'mdi:white-balance-sunny' };
 
+  /* El título de un ítem del menú puede traer etiquetas (<i>…</i>, la cursiva del DI). Donde va como
+     texto plano (el atributo title, data-title, document.title) se le quitan. */
+  const sinEtiquetas = t => String(t == null ? '' : t).replace(/<[^>]+>/g, '');
+
   /* Anclar a una sección con reintentos: las imágenes sin altura reservada
      desplazan el layout al cargar, y un solo scroll queda corto. */
   function anclarA(ancla, scope) {
@@ -115,7 +119,7 @@
               : (m.icon ? `<span class="num num--icono"><iconify-icon icon="${m.icon}"></iconify-icon></span>` : `<span class="num num--vacio"></span>`);
             const nivel = m.tipo === 'subtema' || m.grupo ? 2 : 1;
             html += `
-            <a href="${hrefDe(m)}" class="ova-sidebar__menu-item ${state}" data-title="${m.titulo}" data-id="${m.id}" data-nivel="${nivel}" data-tipo="${m.tipo || (m.grupo ? 'grupo' : '')}" aria-current="${i === idx ? 'page' : 'false'}">
+            <a href="${hrefDe(m)}" class="ova-sidebar__menu-item ${state}" data-title="${sinEtiquetas(m.titulo)}" data-id="${m.id}" data-nivel="${nivel}" data-tipo="${m.tipo || (m.grupo ? 'grupo' : '')}" aria-current="${i === idx ? 'page' : 'false'}">
               ${marca}
               <span class="title">${m.titulo}</span>
             </a>`;
@@ -373,7 +377,7 @@
       const next = idx < C.menu.length - 1 ? C.menu[idx + 1] : null;
       if (next) {
         btn.href = hrefDe(next);
-        btn.title = `Siguiente: ${next.titulo}`;
+        btn.title = `Siguiente: ${sinEtiquetas(next.titulo)}`;
       } else {
         // Última pantalla · llevar al inicio
         btn.href = hrefDe(C.menu[0]);
@@ -1311,7 +1315,7 @@
       vista.innerHTML = '';
       vista.appendChild(tpl.content.cloneNode(true));
       const m = C.menu.find(x => x.id === id);
-      document.title = m.titulo + ' · ' + C.course.name;
+      document.title = sinEtiquetas(m.titulo) + ' · ' + C.course.name;
       // sidebar: re-render con la pantalla activa, preservando scroll y colapso
       const panel = document.querySelector('[data-ova-sidebar]');
       const scroll = panel ? panel.scrollTop : 0;

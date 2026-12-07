@@ -1,0 +1,27 @@
+<!-- UCEN-001 T7 (colores: UCEN-002 T6, paleta de la guía nueva): figura de ejemplo del catálogo («Tarjetas» conectadas, las 3R del cuidado del ambiente: Recicle),
+     dibujada en la familia gráfica de Universidad Central (INSTITUCION §1.4), de la misma mano que las
+     figuras de T6: formas planas sin sombra, la estrella de cuatro puntas naranja, la cuña lima y puntos. Paleta de skin/paleta.css (§1.1).
+     Qué se ve: una caja de cartón con una pila de papel encima, ordenados, y a su lado el símbolo de reciclaje de tres flechas.
+     Se muestra recortada en un círculo de 128 px sobre la tarjeta; sin texto dentro de la figura.
+     Lo destacado va en naranja (el símbolo de reciclaje, lo que vuelve aprovechables el papel y el cartón); el resto en blanco, azul, lavanda, lima y naranja claro. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Papel y cartón organizados junto al símbolo de reciclaje.">
+  <defs><clipPath id="tarjeta-3r-recicla-recorte"><circle cx="80" cy="80" r="80"/></clipPath></defs>
+  <g clip-path="url(#tarjeta-3r-recicla-recorte)">
+    <!-- fondo y familia de la serie, iguales en las tres: disco azul, base lima, cuña, estrella y punto -->
+    <rect width="160" height="160" fill="#F9F3E6"/>
+    <path d="M0 160 V112 A48 48 0 0 1 48 160 Z" fill="#8BAA1F"/>
+    <circle cx="80" cy="80" r="62" fill="#0D2566"/>
+    <path d="M33.6 121H126.4A62 62 0 0 1 33.6 121Z" fill="#8BAA1F"/>
+    <path d="M132 16 C133.6 24 135.6 26 143 27.2 C135.6 28.4 133.6 30.4 132 38.4 C130.4 30.4 128.4 28.4 121 27.2 C128.4 26 130.4 24 132 16 Z" fill="#DB5738"/>
+    <circle cx="140" cy="122" r="4.5" fill="#F2876B"/>
+    <!-- el cartón (caja de esquinas opuestas, con su cinta) y el papel (pila), organizados -->
+    <path d="M34 92H70A8 8 0 0 1 78 100V126H42A8 8 0 0 1 34 118Z" fill="#F2876B"/>
+    <rect x="52" y="92" width="8" height="14" fill="#F2876B"/>
+    <rect x="38" y="84" width="36" height="8" rx="2" fill="#FFFFFF"/>
+    <rect x="40" y="76" width="36" height="8" rx="2" fill="#DCD8EA"/>
+    <rect x="37" y="68" width="36" height="8" rx="2" fill="#FFFFFF"/>
+    <rect x="39" y="60" width="36" height="8" rx="2" fill="#DCD8EA"/>
+    <!-- el símbolo de reciclaje: el destacado -->
+    <path d="M113.6 59.3A21 21 0 0 1 130.7 76.4L135.2 75.6L129.1 87.3L119.3 78.4L123.8 77.6A14 14 0 0 0 112.4 66.2ZM126.1 93.5A21 21 0 0 1 102.8 99.7L101.3 104L94.1 92.9L106.8 88.9L105.2 93.2A14 14 0 0 0 120.7 89ZM90.3 87.2A21 21 0 0 1 96.5 63.9L93.6 60.4L106.8 59.8L103.9 72.8L101 69.3A14 14 0 0 0 96.8 84.8Z" fill="#DB5738"/>
+  </g>
+</svg>

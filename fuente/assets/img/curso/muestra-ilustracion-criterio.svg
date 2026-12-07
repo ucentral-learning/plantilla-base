@@ -1,25 +1,25 @@
-<!-- UCEN-001 T6: figura de ejemplo del catálogo («Ilustración explicativa», tema 2), dibujada en la familia gráfica de
+<!-- UCEN-001 T6 (colores: UCEN-002 T6, paleta de la guía nueva): figura de ejemplo del catálogo («Ilustración explicativa», tema 2), dibujada en la familia gráfica de
      Universidad Central (INSTITUCION §1.4), de la misma mano que ilustracion-descarga.svg: formas planas sin
      sombra, bloques de esquinas opuestas (redondas arriba a la derecha y abajo a la izquierda), la estrella
-     de cuatro puntas coral, la cuña del acento azul pizarra y puntos. Paleta de skin/paleta.css (§1.1).
+     de cuatro puntas naranja, la cuña lima y puntos. Paleta de skin/paleta.css (§1.1).
      Qué se ve: dos tarjetas unidas por una flecha. Izquierda, lo que se volvió abundante: una
      herramienta de IA y el mismo análisis para cuatro personas. Derecha, lo que se volvió escaso: una sola
      persona que pregunta, señala entre tres análisis iguales el que está mal y sostiene su recomendación
      ante quien la cuestiona.
-     Lo destacado: el contorno coral de la tarjeta del criterio, el único contorno de la pieza.
+     Lo destacado: el contorno naranja de la tarjeta del criterio, el único contorno de la pieza.
      Sin texto ni fuentes. -->
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 440" width="1200" height="440" role="img"
-     aria-label="Dos tarjetas unidas por una flecha. A la izquierda, una herramienta de IA entrega el mismo análisis a cuatro personas. A la derecha, con el contorno en coral, una sola persona pregunta, señala el análisis que está mal y sostiene su recomendación.">
+     aria-label="Dos tarjetas unidas por una flecha. A la izquierda, una herramienta de IA entrega el mismo análisis a cuatro personas. A la derecha, con el contorno en naranja, una sola persona pregunta, señala el análisis que está mal y sostiene su recomendación.">
   <defs>
     <clipPath id="ilu-criterio-marco"><rect width="1200" height="440"/></clipPath>
     <!-- un análisis: cabecera, una línea y tres barras que suben -->
     <g id="ilu-criterio-hoja">
-      <path d="M0 0 H54 A10 10 0 0 1 64 10 V82 H10 A10 10 0 0 1 0 72 Z" fill="#F3F5F9"/>
-      <path d="M0 0 H54 A10 10 0 0 1 64 10 V18 H0 Z" fill="#0E2267"/>
-      <rect x="10" y="27" width="44" height="5" rx="2.5" fill="#57688E"/>
-      <rect x="11" y="52" width="10" height="20" rx="3" fill="#F08A6A"/>
-      <rect x="27" y="44" width="10" height="28" rx="3" fill="#2D4BA8"/>
-      <rect x="43" y="36" width="10" height="36" rx="3" fill="#0E2267"/>
+      <path d="M0 0 H54 A10 10 0 0 1 64 10 V82 H10 A10 10 0 0 1 0 72 Z" fill="#F9F3E6"/>
+      <path d="M0 0 H54 A10 10 0 0 1 64 10 V18 H0 Z" fill="#0D2566"/>
+      <rect x="10" y="27" width="44" height="5" rx="2.5" fill="#575B65"/>
+      <rect x="11" y="52" width="10" height="20" rx="3" fill="#F2876B"/>
+      <rect x="27" y="44" width="10" height="28" rx="3" fill="#636F03"/>
+      <rect x="43" y="36" width="10" height="36" rx="3" fill="#0D2566"/>
     </g>
     <!-- una persona: silueta plana, cabeza y hombros -->
     <g id="ilu-criterio-persona">
@@ -37,32 +37,32 @@
   </defs>
 
   <g clip-path="url(#ilu-criterio-marco)">
-    <rect width="1200" height="440" fill="#F3F5F9"/>
+    <rect width="1200" height="440" fill="#F9F3E6"/>
 
     <!-- familia detrás: el bloque azul de esquinas opuestas recortado por el borde, la cuña, la estrella y puntos -->
-    <path d="M596 18 H1126 A130 130 0 0 1 1256 148 V488 H726 A130 130 0 0 1 596 358 Z" fill="#0E2267"/>
-    <path d="M0 440 V330 A110 110 0 0 1 110 440 Z" fill="#57688E"/>
+    <path d="M596 18 H1126 A130 130 0 0 1 1256 148 V488 H726 A130 130 0 0 1 596 358 Z" fill="#0D2566"/>
+    <path d="M0 440 V330 A110 110 0 0 1 110 440 Z" fill="#8BAA1F"/>
     <path d="M556 40 C560.29 61.43 565.64 66.79 586 70 C565.64 73.21 560.29 78.57 556 100 C551.71 78.57 546.36 73.21 526 70 C546.36 66.79 551.71 61.43 556 40 Z" fill="#DB5738"/>
-    <circle cx="548" cy="392" r="11" fill="#F5C9BA"/>
-    <circle cx="578" cy="412" r="6" fill="#0E2267"/>
+    <circle cx="548" cy="392" r="11" fill="#F2876B"/>
+    <circle cx="578" cy="412" r="6" fill="#0D2566"/>
 
     <!-- ══ Izquierda · una herramienta de IA y el mismo análisis para cada quien ══ -->
     <path d="M40 48 H470 A30 30 0 0 1 500 78 V392 H70 A30 30 0 0 1 40 362 Z" fill="#FFFFFF"/>
     <!-- la herramienta: ventana, respuesta y barra de pregunta -->
-    <path d="M185 70 H341 A14 14 0 0 1 355 84 V168 H199 A14 14 0 0 1 185 154 Z" fill="#F3F5F9"/>
-    <path d="M185 70 H341 A14 14 0 0 1 355 84 V94 H185 Z" fill="#0E2267"/>
+    <path d="M185 70 H341 A14 14 0 0 1 355 84 V168 H199 A14 14 0 0 1 185 154 Z" fill="#F9F3E6"/>
+    <path d="M185 70 H341 A14 14 0 0 1 355 84 V94 H185 Z" fill="#0D2566"/>
     <g fill="#FFFFFF">
       <circle cx="199" cy="82" r="3.5"/>
       <circle cx="211" cy="82" r="3.5"/>
       <circle cx="223" cy="82" r="3.5"/>
     </g>
-    <rect x="199" y="104" width="110" height="7" rx="3.5" fill="#57688E"/>
-    <rect x="199" y="117" width="78" height="7" rx="3.5" fill="#57688E"/>
+    <rect x="199" y="104" width="110" height="7" rx="3.5" fill="#575B65"/>
+    <rect x="199" y="117" width="78" height="7" rx="3.5" fill="#575B65"/>
     <rect x="197" y="134" width="146" height="24" rx="12" fill="#FFFFFF"/>
-    <circle cx="329" cy="146" r="9" fill="#0E2267"/>
+    <circle cx="329" cy="146" r="9" fill="#0D2566"/>
     <path d="M329 150 v-8 M325.5 145 l3.5 -3.5 l3.5 3.5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
     <!-- de la herramienta a cada persona -->
-    <g fill="none" stroke="#0E2267" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#0D2566" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
       <path d="M270 172 V186"/>
       <path d="M98 206 V198 a12 12 0 0 1 12 -12 H430 a12 12 0 0 1 12 12 V206"/>
       <path d="M213 186 V206 M327 186 V206"/>
@@ -73,7 +73,7 @@
     <use href="#ilu-criterio-hoja" xlink:href="#ilu-criterio-hoja" x="295" y="218"/>
     <use href="#ilu-criterio-hoja" xlink:href="#ilu-criterio-hoja" x="410" y="218"/>
     <!-- cuatro personas, cada una con su copia -->
-    <g fill="#57688E">
+    <g fill="#575B65">
       <use href="#ilu-criterio-persona-chica" xlink:href="#ilu-criterio-persona-chica" x="98" y="322"/>
       <use href="#ilu-criterio-persona-chica" xlink:href="#ilu-criterio-persona-chica" x="213" y="322"/>
       <use href="#ilu-criterio-persona-chica" xlink:href="#ilu-criterio-persona-chica" x="327" y="322"/>
@@ -81,37 +81,37 @@
     </g>
 
     <!-- la flecha que une las dos tarjetas -->
-    <path d="M512 220 H540 M529 208 l12 12 l-12 12" fill="none" stroke="#0E2267" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M512 220 H540 M529 208 l12 12 l-12 12" fill="none" stroke="#0D2566" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- ══ Derecha · el criterio: una persona, tres momentos ══ -->
-    <!-- LO DESTACADO: el contorno coral de la tarjeta del criterio -->
+    <!-- LO DESTACADO: el contorno naranja de la tarjeta del criterio -->
     <path d="M620 40 H1122 A38 38 0 0 1 1160 78 V400 H658 A38 38 0 0 1 620 362 Z" fill="#DB5738"/>
     <path d="M630 50 H1120 A30 30 0 0 1 1150 80 V390 H660 A30 30 0 0 1 630 360 Z" fill="#FFFFFF"/>
 
     <!-- 1 · pregunta -->
-    <path d="M682 92 H726 A16 16 0 0 1 742 108 V146 H698 A16 16 0 0 1 682 130 Z" fill="#0E2267"/>
-    <path d="M704 145 L712 158 L720 145 Z" fill="#0E2267"/>
+    <path d="M682 92 H726 A16 16 0 0 1 742 108 V146 H698 A16 16 0 0 1 682 130 Z" fill="#0D2566"/>
+    <path d="M704 145 L712 158 L720 145 Z" fill="#0D2566"/>
     <use href="#ilu-criterio-pregunta" xlink:href="#ilu-criterio-pregunta" x="712" y="116" stroke-width="7"/>
     <circle cx="712" cy="137" r="4.5" fill="#FFFFFF"/>
-    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="712" y="264" fill="#0E2267"/>
+    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="712" y="264" fill="#0D2566"/>
 
     <!-- 2 · señala, entre tres análisis iguales, el que está mal -->
     <use href="#ilu-criterio-hoja" xlink:href="#ilu-criterio-hoja" transform="translate(800 104) scale(.8)"/>
     <use href="#ilu-criterio-hoja" xlink:href="#ilu-criterio-hoja" transform="translate(862 104) scale(.8)"/>
     <use href="#ilu-criterio-hoja" xlink:href="#ilu-criterio-hoja" transform="translate(924 104) scale(.8)"/>
-    <circle cx="973" cy="106" r="14" fill="#B23D1C"/>
+    <circle cx="973" cy="106" r="14" fill="#AB2524"/>
     <path d="M967 100 l12 12 M979 100 l-12 12" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M886 304 L938 190" fill="none" stroke="#0E2267" stroke-width="12" stroke-linecap="round"/>
-    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="872" y="264" fill="#0E2267"/>
+    <path d="M886 304 L938 190" fill="none" stroke="#0D2566" stroke-width="12" stroke-linecap="round"/>
+    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="872" y="264" fill="#0D2566"/>
 
     <!-- 3 · sostiene su recomendación ante quien la cuestiona -->
     <use href="#ilu-criterio-hoja" xlink:href="#ilu-criterio-hoja" transform="translate(1012 148) scale(.8)"/>
-    <path d="M1018 304 L1036 224" fill="none" stroke="#0E2267" stroke-width="12" stroke-linecap="round"/>
-    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="1004" y="264" fill="#0E2267"/>
-    <path d="M1080 98 H1110 A12 12 0 0 1 1122 110 V136 H1092 A12 12 0 0 1 1080 124 Z" fill="#57688E"/>
-    <path d="M1093 135 L1101 148 L1109 135 Z" fill="#57688E"/>
+    <path d="M1018 304 L1036 224" fill="none" stroke="#0D2566" stroke-width="12" stroke-linecap="round"/>
+    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="1004" y="264" fill="#0D2566"/>
+    <path d="M1080 98 H1110 A12 12 0 0 1 1122 110 V136 H1092 A12 12 0 0 1 1080 124 Z" fill="#575B65"/>
+    <path d="M1093 135 L1101 148 L1109 135 Z" fill="#575B65"/>
     <use href="#ilu-criterio-pregunta" xlink:href="#ilu-criterio-pregunta" transform="translate(1101 113) scale(.55)" stroke-width="8"/>
     <circle cx="1101" cy="126" r="2.8" fill="#FFFFFF"/>
-    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="1100" y="264" fill="#57688E"/>
+    <use href="#ilu-criterio-persona" xlink:href="#ilu-criterio-persona" x="1100" y="264" fill="#575B65"/>
   </g>
 </svg>

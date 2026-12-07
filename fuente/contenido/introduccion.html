@@ -1,15 +1,94 @@
       <header class="ova-screen__head" data-reveal>
         <!-- Eyebrow: el número de la unidad. Título: el encabezado literal del DI, «Introducción»,
              sin título editorial (INSTITUCION §2). -->
-        <div class="ova-screen__eyebrow">Unidad <span data-ova-hueco="número de la unidad"></span></div>
+        <div class="ova-screen__eyebrow">Unidad 1</div>
         <h1 class="ova-screen__title">Introducción</h1>
-        <p class="ova-screen__lead" data-ova-hueco="párrafo de apertura de la introducción, literal del DI"></p>
+        <p class="ova-screen__lead">
+          Esta plantilla muestra todo lo que un Word de Universidad Central puede pedir y cómo se ve cada pieza
+          en el curso. La mayoría de los ejemplos giran en torno a un tema: cómo se escribe un artículo académico.
+        </p>
       </header>
 
-      <!-- Una sección vacía: /ova-maquetar la llena desde el DI y agrega las que falten,
-           cada una con su ancla en el menú de ova.config.js -->
-      <section class="uc-seccion" id="introduccion-1" data-reveal>
-        <h2 class="uc-seccion__titulo"><span data-ova-hueco="título de la sección, literal del DI"></span></h2>
+      <!-- Ilustración explicativa de apertura (catálogo): la dibujó el agente ilustrador en la familia
+           gráfica de Universidad Central (INSTITUCION §1.4) desde el texto de esta pantalla; guion en
+           insumos/ILUSTRACIONES.md. El pie es capa editorial del kit. -->
+      <figure class="ova-ilustracion" data-reveal>
+        <img src="assets/img/curso/intro-articulo-imryd.svg"
+             alt="A la izquierda, un lector señala un artículo. El artículo ocupa la derecha, partido en cuatro bloques de texto unidos por un lomo naranja con las letras I, M, R y D, una por sección." />
+        <figcaption>El artículo se divide en cuatro secciones que van siempre en el mismo orden: introducción, método, resultados y discusión.</figcaption>
+      </figure>
+
+      <!-- Apertura: la idea central de la unidad, literal del Word, con el remate en negrilla.
+           Banner destacado - claro (catálogo). -->
+      <div class="ova-banner ova-banner--claro" data-reveal>
+        <p class="ova-banner__frase">Un artículo académico no es un informe largo ni un ensayo libre: es un texto con una estructura acordada por la comunidad científica para que cualquier lector pueda <strong>seguir el razonamiento, verificar las fuentes y juzgar las conclusiones</strong>.</p>
+      </div>
+
+      <section class="uc-seccion" id="que-va-a-lograr" data-reveal>
+        <h2 class="uc-seccion__titulo">Qué va a lograr <span class="uc-suave">en esta</span> <span class="uc-destacado">unidad</span></h2>
+        <!-- Bloque destacado - sin fondo (catálogo): los campos del Word, rótulo y párrafo, misma pieza
+             para todos. Los iconos son decorativos (el rótulo dice lo que es cada campo). -->
+        <div class="ova-campos">
+          <div class="ova-campo">
+            <iconify-icon class="ova-campo__icono" icon="mdi:target" aria-hidden="true"></iconify-icon>
+            <h4 class="ova-campo__titulo">Resultado de aprendizaje</h4>
+            <p>Redacta un artículo académico con la estructura IMRyD (introducción, método, resultados y discusión), con citas y referencias en formato APA, aplicando criterios de claridad, coherencia y honestidad intelectual.</p>
+          </div>
+          <div class="ova-campo">
+            <iconify-icon class="ova-campo__icono" icon="mdi:account-group-outline" aria-hidden="true"></iconify-icon>
+            <h4 class="ova-campo__titulo">Público objetivo</h4>
+            <p>Estudiantes de posgrado que preparan su primer artículo para una revista indexada o el capítulo de resultados de su trabajo de grado.</p>
+          </div>
+          <div class="ova-campo">
+            <iconify-icon class="ova-campo__icono" icon="mdi:file-check-outline" aria-hidden="true"></iconify-icon>
+            <h4 class="ova-campo__titulo">Evidencia de la unidad</h4>
+            <p>El borrador completo de un artículo de entre 4000 y 6000 palabras, con resumen, palabras clave, las cuatro secciones IMRyD y la lista de referencias.</p>
+          </div>
+        </div>
       </section>
 
-      <div data-ova-hueco="contenido de la sección: el componente lo elige /ova-maquetar desde el DI" data-reveal></div>
+      <section class="uc-seccion" id="como-esta-organizada" data-reveal>
+        <h2 class="uc-seccion__titulo">Cómo está organizada <span class="uc-suave">la</span> <span class="uc-destacado">unidad</span></h2>
+        <p>Siete temas, uno por familia de componentes. En cada uno, el nombre de la pieza es el rótulo que el instruccional escribe en el Word.</p>
+
+        <!-- Lista numerada con icono (catálogo): un párrafo completo del Word por ítem; el número lo pone
+             la pieza; los iconos son decorativos. -->
+        <ol class="ova-numerada ova-numerada--icono">
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">01</span><iconify-icon class="ova-numerada__icono" icon="mdi:format-text"></iconify-icon></div>
+            <p>En el primer tema, <strong>Texto y énfasis</strong>: subtítulos, listas, tablas, bloque destacado, descarga, recursos y enlaces, citas, banner, comparativo, bloque de código y pausa didáctica.</p>
+          </li>
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">02</span><iconify-icon class="ova-numerada__icono" icon="mdi:image-outline"></iconify-icon></div>
+            <p>En el segundo, <strong>Figuras, video y pódcast</strong>: imagen con leyenda, figura pendiente, foto decorativa, ilustración explicativa, video y las vistas del pódcast.</p>
+          </li>
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">03</span><iconify-icon class="ova-numerada__icono" icon="mdi:gesture-tap"></iconify-icon></div>
+            <p>En el tercero, <strong>Componentes básicos</strong>: acordeón, carruseles de tarjetas y de fotos, slide, pestañas y botón de ventana modal.</p>
+          </li>
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">04</span><iconify-icon class="ova-numerada__icono" icon="mdi:stairs"></iconify-icon></div>
+            <p>En el cuarto, <strong>Componentes de pasos y líneas de tiempo</strong>: acordeón numerado, rutas de pasos, slider de pasos, listados de pasos y líneas de tiempo.</p>
+          </li>
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">05</span><iconify-icon class="ova-numerada__icono" icon="mdi:cards-outline"></iconify-icon></div>
+            <p>En el quinto, <strong>Tarjetas</strong>: tarjetas con icono, conectadas, con foto, que giran y con botón.</p>
+          </li>
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">06</span><iconify-icon class="ova-numerada__icono" icon="mdi:chart-box-outline"></iconify-icon></div>
+            <p>En el sexto, <strong>Infografías e interactivos</strong>: imagen con puntos interactivos, cifras destacadas, proceso escalonado y antes y después.</p>
+          </li>
+          <li class="ova-numerada__item">
+            <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">07</span><iconify-icon class="ova-numerada__icono" icon="mdi:clipboard-check-outline"></iconify-icon></div>
+            <p>En el séptimo, <strong>Actividades para practicar</strong>: pregunta, verdadero o falso, relacionar, ordenar, clasificar, lista de verificación y para reflexionar. La unidad cierra con la evaluación, las referencias y los créditos.</p>
+          </li>
+        </ol>
+      </section>
+
+      <div class="ova-callout" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:file-word-outline"></iconify-icon></div>
+        <div>
+          <span class="ova-callout__tag">Cómo leer esta plantilla</span>
+          <p>Cada componente trae su <strong>rótulo del Word</strong>, una nota de cuándo usarlo, el ejemplo vivo y un botón que muestra cómo se escribe en el documento. Lo que el instruccional escribe es el texto; la forma la pone la plantilla.</p>
+        </div>
+      </div>

@@ -1,29 +1,33 @@
-<!-- PORTADA · Universidad Central: la clara del diseñador (Portada de inicio.svg), elegida por el arquitecto
-     en la muestra de UCEN-001 (2026-11-22). Su CSS está en skin.css (.uc-portada--clara). El logo blanco va
-     sobre un bloque azul (D14); el título, literal del DI y tal como se escribe, en dos líneas: la primera
-     en azul marino y la segunda en coral (.uc-portada__title-2); el filete es del acento. -->
-<section class="uc-portada uc-portada--clara">
-  <div class="uc-portada__texto">
-    <div class="uc-portada__logo"><img src="assets/img/logos/uc-logo-portada.png" alt="Universidad Central" /></div>
-
-    <div class="uc-portada__eyebrow">Unidad 1</div>
-
-    <h1 class="uc-portada__title" lang="es">Catálogo <span class="uc-portada__title-2">de componentes</span></h1>
-
-    <p class="uc-portada__sub">Plantilla base del recurso educativo</p>
-
-    <p class="uc-portada__frase">Cada tema reúne una familia de componentes, con su ejemplo y su ventana «Cómo va en el Word».</p>
-
-    <a class="uc-portada__cta" href="temario.html">
-      Ver el contenido
-      <iconify-icon icon="mdi:arrow-right"></iconify-icon>
-    </a>
+<!-- PORTADA · Universidad Central (UCEN-002): la del diseñador en la plantilla 0.3_M. Su CSS está en
+     skin.css (.uc-portada). En un curso, todo el texto es literal de la sección «Portada» del DI. -->
+<section class="uc-portada">
+  <div class="uc-portada__top">
+    <div class="uc-portada__logo"><img src="assets/img/logos/uc-logo-portada.png" alt="Universidad Central" width="720" height="99" /></div>
+    <p class="uc-portada__meta"><span>Trayecto 1</span></p>
   </div>
 
-  <div class="uc-portada__visual" aria-hidden="true">
-    <span class="uc-portada__banda uc-portada__banda--azul"></span>
-    <span class="uc-portada__banda uc-portada__banda--acento"></span>
-    <!-- Foto de los archivos del cliente (BNN/T3.png); licencia por confirmar (D11). -->
-    <div class="uc-portada__foto"><img src="assets/img/curso/portada.webp" alt="" /></div>
+  <div class="uc-portada__escena">
+    <div class="uc-portada__texto">
+      <h1 class="uc-portada__title" lang="es">Catálogo <span class="uc-portada__title-2">de componentes</span></h1>
+
+      <div class="uc-portada__info">
+        <p class="uc-portada__sub">Plantilla base del recurso educativo</p>
+
+        <p class="uc-portada__frase">Cada tema reúne una familia de componentes, con su ejemplo y su ventana «Cómo va en el Word».</p>
+
+        <div class="uc-portada__acciones">
+          <a class="uc-portada__cta" href="temario.html"><span class="uc-portada__cta-ico" aria-hidden="true"><iconify-icon icon="mdi:arrow-right"></iconify-icon></span>Ver el contenido</a>
+          <a class="uc-portada__descarga" href="{{PDF}}" download title="Descargar el PDF del curso" aria-label="Descargar el PDF del curso" data-ova-pdf-btn><iconify-icon icon="mdi:download"></iconify-icon></a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="uc-portada__figura" aria-hidden="true">
+      <span class="uc-portada__flor"></span>
+      <!-- Foto de muestra del diseñador (02_Imagenes/Fotografias/portada.jpg); licencia por confirmar. -->
+      <div class="uc-portada__foto"><img src="assets/img/curso/portada.webp" alt="" /></div>
+      <span class="uc-portada__punto uc-portada__punto--naranja"></span>
+      <span class="uc-portada__punto uc-portada__punto--blanco"></span>
+    </figure>
   </div>
 </section>

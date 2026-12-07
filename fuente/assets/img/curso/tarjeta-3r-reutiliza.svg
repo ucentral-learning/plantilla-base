@@ -1,0 +1,28 @@
+<!-- UCEN-001 T7 (colores: UCEN-002 T6, paleta de la guía nueva): figura de ejemplo del catálogo («Tarjetas» conectadas, las 3R del cuidado del ambiente: Reutilice),
+     dibujada en la familia gráfica de Universidad Central (INSTITUCION §1.4), de la misma mano que las
+     figuras de T6: formas planas sin sombra, la estrella de cuatro puntas naranja, la cuña lima y puntos. Paleta de skin/paleta.css (§1.1).
+     Qué se ve: un frasco de vidrio con la rosca del cuello a la vista, usado como portalápices: tres lápices asoman de él.
+     Se muestra recortada en un círculo de 128 px sobre la tarjeta; sin texto dentro de la figura.
+     Lo destacado va en naranja (el lápiz del centro, el nuevo uso del frasco); el resto en blanco, azul, lavanda, lima y naranja claro. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Frasco de vidrio reutilizado como portalápices.">
+  <defs><clipPath id="tarjeta-3r-reutiliza-recorte"><circle cx="80" cy="80" r="80"/></clipPath></defs>
+  <g clip-path="url(#tarjeta-3r-reutiliza-recorte)">
+    <!-- fondo y familia de la serie, iguales en las tres: disco azul, base lima, cuña, estrella y punto -->
+    <rect width="160" height="160" fill="#F9F3E6"/>
+    <path d="M0 160 V112 A48 48 0 0 1 48 160 Z" fill="#8BAA1F"/>
+    <circle cx="80" cy="80" r="62" fill="#0D2566"/>
+    <path d="M33.6 121H126.4A62 62 0 0 1 33.6 121Z" fill="#8BAA1F"/>
+    <path d="M132 16 C133.6 24 135.6 26 143 27.2 C135.6 28.4 133.6 30.4 132 38.4 C130.4 30.4 128.4 28.4 121 27.2 C128.4 26 130.4 24 132 16 Z" fill="#DB5738"/>
+    <circle cx="140" cy="122" r="4.5" fill="#F2876B"/>
+    <!-- los lápices: el del centro es el destacado; la madera de la punta en crema -->
+    <g transform="rotate(-16 68 76)"><path d="M59.5 49H72.5V83H59.5ZM62.8 42.5L66 36L69.2 42.5Z" fill="#F2876B"/><path d="M59.5 49L62.8 42.5H69.2L72.5 49Z" fill="#F9F3E6"/></g>
+    <g transform="rotate(16 92 76)"><path d="M87.5 49H100.5V83H87.5ZM90.8 42.5L94 36L97.2 42.5Z" fill="#DCD8EA"/><path d="M87.5 49L90.8 42.5H97.2L100.5 49Z" fill="#F9F3E6"/></g>
+    <g><path d="M73 37H87V77H73ZM76.5 30.5L80 24L83.5 30.5Z" fill="#DB5738"/><path d="M73 37L76.5 30.5H83.5L87 37Z" fill="#F9F3E6"/></g>
+    <!-- el frasco de vidrio: cuello con rosca, cuerpo de esquinas opuestas y brillo -->
+    <rect x="58" y="64" width="44" height="18" fill="#FFFFFF"/>
+    <rect x="55" y="64" width="50" height="5" rx="2.5" fill="#DCD8EA"/>
+    <rect x="55" y="72" width="50" height="5" rx="2.5" fill="#DCD8EA"/>
+    <path d="M50 80H96A14 14 0 0 1 110 94V126H64A14 14 0 0 1 50 112Z" fill="#FFFFFF"/>
+    <rect x="59" y="90" width="7" height="26" rx="3.5" fill="#DCD8EA"/>
+  </g>
+</svg>

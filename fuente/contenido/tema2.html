@@ -93,18 +93,18 @@
         <h2 class="uc-seccion__titulo">Ilustración explicativa <span class="uc-sub__nota">(la dibuja el agente ilustrador; muestra de la familia gráfica)</span></h2>
         <figure class="ova-ilustracion">
           <img src="assets/img/curso/muestra-ilustracion-criterio.svg"
-               alt="Dos tarjetas unidas por una flecha. A la izquierda, una herramienta de IA entrega el mismo análisis a cuatro personas. A la derecha, con el contorno en coral, una sola persona pregunta, señala el análisis que está mal y sostiene su recomendación." />
-          <figcaption>Dos tarjetas en contraste: lo que se volvió abundante y lo que se volvió escaso. Un solo elemento en coral marca la idea central.</figcaption>
+               alt="Dos tarjetas unidas por una flecha. A la izquierda, una herramienta de IA entrega el mismo análisis a cuatro personas. A la derecha, con el contorno en naranja, una sola persona pregunta, señala el análisis que está mal y sostiene su recomendación." />
+          <figcaption>Dos tarjetas en contraste: lo que se volvió abundante y lo que se volvió escaso. Un solo elemento en naranja marca la idea central.</figcaption>
         </figure>
         <figure class="ova-ilustracion">
           <img src="assets/img/curso/muestra-ilustracion-abanico.svg"
-               alt="Una primera respuesta se abre en tres preguntas: dame otra opción, argumenta en contra, dime qué te falta. Las tres llegan a una persona que decide, con el contorno de la alternativa elegida en coral." />
+               alt="Una primera respuesta se abre en tres preguntas: dame otra opción, argumenta en contra, dime qué te falta. Las tres llegan a una persona que decide, con el contorno de la alternativa elegida en naranja." />
           <figcaption>Un proceso que se abre y se cierra: la respuesta, las tres preguntas y quien decide. Los rótulos son literales del texto.</figcaption>
         </figure>
         <figure class="ova-ilustracion">
           <img src="assets/img/curso/muestra-ilustracion-cadena.svg"
-               alt="Cinco tarjetas en fila unidas por flechas: obligación, decisión de gobierno, control técnico, evidencia y verificación periódica. La evidencia lleva el contorno en coral y una flecha vuelve de la verificación a la evidencia." />
-          <figcaption>Una cadena de cinco pasos con una vuelta atrás. Piezas blancas con trazo azul y fondo azul claro.</figcaption>
+               alt="Cinco tarjetas en fila unidas por flechas: obligación, decisión de gobierno, control técnico, evidencia y verificación periódica. La evidencia lleva el contorno en naranja y una flecha vuelve de la verificación a la evidencia." />
+          <figcaption>Una cadena de cinco pasos con una vuelta atrás. Piezas blancas con trazo azul y fondo crema.</figcaption>
         </figure>
         <div class="ova-catalogo__acciones">
           <button class="ova-btn ova-btn--outline" data-ova-modal-open="cat-t2-ilustracion"><iconify-icon icon="mdi:file-word-outline"></iconify-icon> Cómo va en el Word</button>
@@ -127,6 +127,16 @@
           <div class="ova-video ova-video--marco">
             <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
               <iframe src="https://player.vimeo.com/video/ID-DEL-VIDEO" title="Video de bienvenida" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+              <!-- Carátula del video (pieza propia de la piel, INSTITUCION §3; UCEN-002 D13): el título es la leyenda del Word; el tema, el de la pantalla. -->
+              <button type="button" class="uc-video-portada" aria-label="Reproducir el video: Video de bienvenida">
+                <span class="uc-video-portada__flor" aria-hidden="true"></span>
+                <img class="uc-video-portada__logo" src="assets/img/logos/uc-logo-portada.png" alt="" width="720" height="99" />
+                <span class="uc-video-portada__tema">Tema {{NUM}}</span>
+                <span class="uc-video-portada__titulo">Video de bienvenida</span>
+                <span class="uc-video-portada__nota">Haga clic para reproducir</span>
+                <span class="uc-video-portada__play" aria-hidden="true"><iconify-icon icon="mdi:play"></iconify-icon></span>
+                <span class="uc-video-portada__origen">Vimeo</span>
+              </button>
             </div>
           </div>
           <figcaption class="ova-figura__leyenda">

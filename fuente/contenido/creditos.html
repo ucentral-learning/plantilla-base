@@ -1,22 +1,36 @@
       <header class="ova-screen__head" data-reveal>
-        <div class="ova-screen__eyebrow">Unidad <span data-ova-hueco="número de la unidad"></span></div>
+        <div class="ova-screen__eyebrow">Unidad 1</div>
         <h1 class="ova-screen__title">Créditos</h1>
       </header>
 
-      <!-- Sección «Créditos» del Word (cargo, persona, versión y año; los rótulos con sus dos puntos y en
-           negrilla, como en el Word), con la pieza de Universidad Central (.uc-creditos, como la plantilla-base). Va un
-           .uc-creditos__rol por cada cargo del Word. El texto del © lo pone el kit y está pendiente de
-           que Universidad Central lo confirme (INSTITUCION §6); el año es el del Word. -->
+      <!-- Banner (D9): la foto de la pantalla dentro del marco de la piel. -->
+      <figure class="uc-banner-tema" data-reveal>
+        <img src="assets/img/curso/banner-creditos.webp" alt="" />
+      </figure>
+
+      <!-- Créditos: cierra la unidad después de Referencias. Los datos vienen de la sección «Créditos»
+           del Word: cargo según la persona, versión y año. Entre corchetes, lo que cambia en cada
+           unidad. Sin bloque de fotografías, como en las otras plantillas-base de la RED: las licencias
+           de las fotos van en insumos/imagenes/LICENCIAS.md. El texto del © es del kit y está pendiente
+           de que Universidad Central lo confirme (INSTITUCION §6). -->
       <section class="uc-creditos" data-reveal>
-        <p class="uc-creditos__unidad">Unidad <span data-ova-hueco="número de la unidad"></span></p>
+        <p class="uc-creditos__unidad">Unidad 1. Catálogo de componentes</p>
         <dl class="uc-creditos__roles">
           <div class="uc-creditos__rol">
-            <dt><strong data-ova-hueco="cargo con sus dos puntos, literal de la sección «Créditos» del DI"></strong></dt>
-            <dd data-ova-hueco="persona, literal del DI"></dd>
+            <dt><strong>Docente autora:</strong></dt>
+            <dd>[Nombre de la docente]</dd>
+          </div>
+          <div class="uc-creditos__rol">
+            <dt><strong>Asesora tecnopedagógica:</strong></dt>
+            <dd>[Nombre de la asesora]</dd>
+          </div>
+          <div class="uc-creditos__rol">
+            <dt><strong>Diseñador instruccional:</strong></dt>
+            <dd>[Nombre del diseñador]</dd>
           </div>
         </dl>
         <footer class="uc-creditos__pie">
-          <span>© <span data-ova-hueco="año, del DI"></span> Universidad Central. Todos los derechos reservados.</span>
-          <span><strong>Versión:</strong> <span data-ova-hueco="número de la versión, del DI"></span></span>
+          <span>© 2026 Universidad Central. Todos los derechos reservados.</span>
+          <span><strong>Versión:</strong> 1</span>
         </footer>
       </section>

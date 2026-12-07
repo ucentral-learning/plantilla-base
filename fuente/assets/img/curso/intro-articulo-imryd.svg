@@ -1,0 +1,68 @@
+<!-- UCEN-001 T8 (colores: UCEN-002 T6, paleta de la guía nueva): ilustración explicativa de apertura de la introducción de la plantilla-base, dibujada en la
+     familia gráfica de Universidad Central (INSTITUCION §1.4), de la misma mano que las figuras de T6 y T7:
+     formas planas sin sombra, bloques de esquinas opuestas (redondas arriba a la derecha y abajo a la
+     izquierda), el bloque azul recortado por el borde, la estrella de cuatro puntas naranja, la cuña
+     lima y puntos. Paleta de skin/paleta.css (§1.1).
+     Idea: el artículo académico es un texto con una estructura acordada.
+     Qué se ve: a la derecha, sobre el bloque azul, un artículo: la barra de su título y, debajo,
+     cuatro bloques de texto apilados, sujetos por la izquierda por un mismo lomo naranja que lleva la inicial
+     de cada sección (introducción, método, resultados y discusión: I, M, R y D). A la izquierda, sobre el
+     fondo claro, la silueta de un lector señala el artículo con el brazo.
+     Lo destacado: el lomo naranja, la estructura que sujeta las cuatro secciones.
+     Rótulos: las cuatro iniciales, en Poppins Medium a 48 px y en blanco, pasadas a trazos; sin fuentes. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img"
+     aria-label="A la izquierda, un lector señala un artículo. El artículo ocupa la derecha, partido en cuatro bloques de texto unidos por un lomo naranja con las letras I, M, R y D, una por sección.">
+  <defs>
+    <clipPath id="ilu-imryd-marco"><rect width="1200" height="440"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ilu-imryd-marco)">
+    <rect width="1200" height="440" fill="#F9F3E6"/>
+
+    <!-- familia detrás: el bloque azul de esquinas opuestas recortado por el borde, la cuña, la estrella y puntos -->
+    <path d="M560 18 H1126 A130 130 0 0 1 1256 148 V488 H690 A130 130 0 0 1 560 358 Z" fill="#0D2566"/>
+    <path d="M0 440 V330 A110 110 0 0 1 110 440 Z" fill="#8BAA1F"/>
+    <path d="M150 44 C154.29 65.43 159.64 70.79 180 74 C159.64 77.21 154.29 82.57 150 104 C145.71 82.57 140.36 77.21 120 74 C140.36 70.79 145.71 65.43 150 44 Z" fill="#DB5738"/>
+    <circle cx="500" cy="380" r="11" fill="#F2876B"/>
+    <circle cx="530" cy="404" r="6" fill="#0D2566"/>
+    <circle cx="1150" cy="404" r="7" fill="#F2876B"/>
+
+    <!-- ══ El lector: una silueta que señala el artículo ══ -->
+    <path d="M330 330 L500 160" fill="none" stroke="#0D2566" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="300" cy="196" r="36" fill="#0D2566"/>
+    <path d="M235 450 V321 A65 65 0 0 1 365 321 V450 Z" fill="#0D2566"/>
+
+    <!-- ══ El artículo: su título y, debajo, las cuatro secciones ══ -->
+    <path d="M640 40 H1072 A12 12 0 0 1 1084 52 V84 H652 A12 12 0 0 1 640 72 Z" fill="#FFFFFF"/>
+    <rect x="666" y="57" width="220" height="10" rx="5" fill="#0D2566"/>
+    <g fill="#FFFFFF">
+      <path d="M720 92 H1072 A12 12 0 0 1 1084 104 V162 H732 A12 12 0 0 1 720 150 Z"/>
+      <path d="M720 172 H1072 A12 12 0 0 1 1084 184 V242 H732 A12 12 0 0 1 720 230 Z"/>
+      <path d="M720 252 H1072 A12 12 0 0 1 1084 264 V322 H732 A12 12 0 0 1 720 310 Z"/>
+      <path d="M720 332 H1072 A12 12 0 0 1 1084 344 V402 H732 A12 12 0 0 1 720 390 Z"/>
+    </g>
+    <g fill="#DCD8EA">
+      <rect x="764" y="112" width="270" height="10" rx="5"/>
+      <rect x="764" y="132" width="190" height="10" rx="5"/>
+      <rect x="764" y="192" width="244" height="10" rx="5"/>
+      <rect x="764" y="212" width="270" height="10" rx="5"/>
+      <rect x="764" y="272" width="270" height="10" rx="5"/>
+      <rect x="764" y="292" width="160" height="10" rx="5"/>
+      <rect x="764" y="352" width="222" height="10" rx="5"/>
+      <rect x="764" y="372" width="270" height="10" rx="5"/>
+    </g>
+
+    <!-- LO DESTACADO: el lomo naranja que sujeta las cuatro secciones, la estructura acordada -->
+    <path d="M640 92 H726 A12 12 0 0 1 738 104 V402 H652 A12 12 0 0 1 640 390 Z" fill="#DB5738"/>
+
+    <!-- Las iniciales de las cuatro secciones, literales (IMRyD) -->
+    <!-- rótulo: I -->
+    <path fill="#FFFFFF" d="M691.74 110.44V143.8H686.26V110.44Z"/>
+    <!-- rótulo: M -->
+    <path fill="#FFFFFF" d="M706.57 190.44V223.8H701.1V200.95L690.92 223.8H687.13L676.9 200.95V223.8H671.43V190.44H677.34L689.05 216.6L700.71 190.44Z"/>
+    <!-- rótulo: R -->
+    <path fill="#FFFFFF" d="M694.76 303.8 687.08 290.46H682.9V303.8H677.43V270.44H688.95Q692.79 270.44 695.46 271.78Q698.12 273.13 699.44 275.38Q700.76 277.64 700.76 280.42Q700.76 283.69 698.86 286.35Q696.97 289.02 693.03 289.98L701.29 303.8ZM682.9 286.09H688.95Q692.02 286.09 693.58 284.55Q695.14 283.02 695.14 280.42Q695.14 277.83 693.61 276.37Q692.07 274.9 688.95 274.9H682.9Z"/>
+    <!-- rótulo: D -->
+    <path fill="#FFFFFF" d="M704.19 367.24Q704.19 372.33 702.01 376.07Q699.82 379.82 695.82 381.81Q691.81 383.8 686.48 383.8H675.58V350.44H686.48Q691.81 350.44 695.82 352.48Q699.82 354.52 702.01 358.34Q704.19 362.15 704.19 367.24ZM698.58 367.24Q698.58 361.43 695.46 358.17Q692.34 354.9 686.48 354.9H681.06V379.34H686.48Q692.34 379.34 695.46 376.17Q698.58 373 698.58 367.24Z"/>
+  </g>
+</svg>
