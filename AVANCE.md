@@ -1,4 +1,4 @@
-# Avance · Catálogo de componentes · 2026-12-07
+# Avance · Catálogo de componentes · 2026-12-08
 
 Esta entrega es un avance: lo que sigue está detenido y llega en una entrega siguiente.
 

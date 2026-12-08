@@ -44,7 +44,7 @@ module.exports = {
   },
 
   /* MENÚ · la estructura RED:
-       - `tipo: 'especial'`  → secciones estructurales que tiene toda unidad
+       - `tipo: 'especial'`  → secciones estructurales que tiene todo trayecto
                                (inicio, contenido, introducción, conclusión,
                                evaluación, glosario, referencias, créditos). Icono, no número.
        - `tipo: 'tema'`      → contenido temático, numerado 1, 2, 3…
@@ -52,11 +52,11 @@ module.exports = {
      `.uc-seccion` con ese `id` (único en todo el curso). */
   menu: [
     { id: 'portada',      titulo: 'Inicio',                  tipo: 'especial', icon: 'mdi:home-outline' },
-    { id: 'temario',      titulo: 'Contenido de la unidad',  tipo: 'especial', icon: 'mdi:map-outline' },
+    { id: 'temario',      titulo: 'Contenido del trayecto', tipo: 'especial', icon: 'mdi:map-outline' },
 
     { id: 'introduccion', titulo: 'Introducción',            tipo: 'especial', icon: 'mdi:information-variant',
-      secciones: [ { titulo: 'Qué va a lograr en esta unidad', ancla: 'que-va-a-lograr' },
-                   { titulo: 'Cómo está organizada la unidad', ancla: 'como-esta-organizada' } ] },
+      secciones: [ { titulo: '¿Qué va a lograr en este trayecto?', ancla: 'que-va-a-lograr' },
+                   { titulo: 'Cómo está organizado el trayecto', ancla: 'como-esta-organizada' } ] },
 
     /* PLANTILLA BASE: cada tema reúne una familia de componentes del catálogo, generada con
        scripts/generar-plantilla.js. Las familias se suman a medida que la piel las viste (UCEN-001 T5 a T8). */
