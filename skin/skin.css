@@ -182,6 +182,11 @@ h1, h2, h3, h4, .ova-screen__title { font-family: var(--font-display); }
    fila y se alinea con el de su pantalla (sin esto caía en la columna de 32 px del número y se partía
    palabra por palabra; diagramador, T8). */
 .ova-sidebar__menu-item[data-tipo="seccion"]:not(:has(.num)) { grid-template-columns: 1fr; padding-left: 29px; }
+/* Menú colapsado: el motor oculta el número de cada ítem al colapsar y el ícono va dentro de él; se
+   devuelve, como en las pieles de andina, scala-learning y upanamericana, y los sub-ítems de sección no
+   van en la barra angosta (el menú colapsado quedaba vacío; reporte del arquitecto, 2026-12-08). */
+[data-sidebar-collapsed="true"] .ova-sidebar__menu-item .num { display: grid !important; place-items: center; }
+[data-sidebar-collapsed="true"] .ova-sidebar__menu-item[data-tipo="seccion"] { display: none !important; }
 
 /* --- «Siguiente»: el motor pinta la palabra con --c-acento sobre el fondo del menú (azul sobre
    azul); va en naranja claro, y en la versión «Clara», en azul. La flecha, blanca en un círculo
